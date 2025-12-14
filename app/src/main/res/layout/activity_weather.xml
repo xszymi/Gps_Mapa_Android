@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".WeatherActivity"
+    android:orientation="vertical">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/red"/>
+    <EditText
+        android:id="@+id/sprawdz_miasto"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="podaj miasto"
+        android:gravity="center_horizontal"
+        android:textSize="25dp"
+        android:layout_marginHorizontal="50dp"
+        android:layout_marginVertical="20dp"/>
+    <Button
+        android:id="@+id/sprawdz"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:text="Sprawdź pogodę"
+        android:textSize="20dp"
+        android:layout_marginBottom="20dp"/>
+    <TextView
+        android:id="@+id/miasto"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Toruń"
+        android:textAlignment="center"
+        android:textSize="45dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Temperatura:"
+        android:textAlignment="center"
+        android:textSize="20dp"
+        android:layout_marginTop="25dp"/>
+
+    <TextView
+        android:id="@+id/temperatura"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textAlignment="center"
+        android:textSize="25dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Pogoda:"
+        android:textAlignment="center"
+        android:textSize="20dp"
+        android:layout_marginTop="25dp"/>
+
+    <TextView
+        android:id="@+id/pogoda"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textAlignment="center"
+        android:textSize="25dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Wilgotność:"
+        android:textAlignment="center"
+        android:textSize="20dp"
+        android:layout_marginTop="25dp"/>
+
+    <TextView
+        android:id="@+id/wilgotnosc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textAlignment="center"
+        android:textSize="25dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Prędkość wiatru:"
+        android:textAlignment="center"
+        android:textSize="20dp"
+        android:layout_marginTop="25dp"/>
+
+    <TextView
+        android:id="@+id/wiatr"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textAlignment="center"
+        android:textSize="25dp" />
+
+</LinearLayout>
